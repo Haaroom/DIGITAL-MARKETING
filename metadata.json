@@ -1,0 +1,6 @@
+{
+  "name": "MarketFlow Enterprise",
+  "description": "An enterprise-grade Digital Marketing Agency Management Dashboard to monitor campaigns, clients, financial forecasting, content schedules, lead funnels, and AI marketing insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
